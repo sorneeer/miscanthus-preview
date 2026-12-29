@@ -1,0 +1,3 @@
+# Local preview: do not index. Replace after the production domain is approved.
+User-agent: *
+Disallow: /
